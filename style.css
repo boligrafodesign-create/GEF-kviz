@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+  background: url("https://cdn.britannica.com/37/245037-050-79129D52/world-map-continents-oceans.jpg") no-repeat center center fixed;
+  background-size: cover; /* da slika prekrije celu pozadinu */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  color: rgb(2, 1, 65);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+.quiz-container {
+    background-color: rgb(216, 217, 230);
+    border-radius: 15px;
+    width: 600px;
+    overflow: hidden;
+}
+
+.quiz-header {
+    padding: 4rem;
+}
+
+h2 {
+    padding: 1rem;
+    text-align: center;
+    margin: 0;
+}
+
+ul{
+list-style-type: none;
+padding:0;
+}
+
+ul li {
+    font-size: 1.2rem;
+    margin: 1rem 0;
+}
+
+ul li label {
+    cursor: pointer;
+}
+
+button {
+    background-color: rgb(2, 1, 65);
+color: rgb(255, 255, 255); 
+   border: none;
+display: block;
+width: 100%;
+cursor: pointer;
+font-size: 1.1rem;
+padding: 1.3rem;
+}
+
+button:hover {
+background-color: chartreuse;
+}
+
+button:focus {
+outline: none;
+background-color: chartreuse;
+}
